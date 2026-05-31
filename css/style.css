@@ -1,0 +1,97 @@
+.navbar-brand h4{
+  font-size: 30px;
+  font-weight: 700;
+  margin-left: 20px;
+}
+.l1{
+  color: rgb(216, 216, 7);
+}
+.l2{
+ color: rgb(5, 155, 5);
+}
+
+.body{
+  font-family: "Outfit", sans-serif;
+}
+
+.delivery-text{
+  font-size: 25px;
+  font-weight: 700;
+  margin-left: 30px;
+  margin-bottom: 5px;
+  margin-top: 8px;
+}
+
+.para{
+  font-size: 14px;
+  font-weight: 500;
+  margin-left: 33px;
+}
+
+.form-control{
+  width: 750px;
+  margin-left: 30px;
+  margin-top: 10px;
+  border-radius: 40px;
+  height: 50px;
+  
+}
+
+.navbar-collapse ul li a{
+  font-size: 18px;
+  font-weight: 500;
+  height: 40px;
+  width: 120px;
+  margin-left: 10px;
+  border-radius: 40px;
+}
+
+.btn122{
+  width: 120px;
+  height: 40px;
+  border-radius: 40px;
+  margin-right: 30px;
+}
+
+.imagephoto img{
+  width: 85%;
+  height: 300px;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 15px;
+  
+}
+
+.card {
+  border-radius: 25px;
+  
+}
+
+.carditem img{
+  margin-top: 20px;
+  width: 130px;
+  height: 210px;
+  border-top-left-radius: 25px;
+  border-top-right-radius: 25px;
+}
+
+.Rolling h3{
+  font-size: 25px;
+  font-weight: 700;
+  margin-left: 30px;
+  
+}
+
+.seeall p{
+  font-size: 18px;
+  font-weight: 500;
+  margin-left: 40px;
+}
+
+.card-body p{
+  font-size: 14px;
+  font-weight: 500;
+  margin-left: 30px;
+}
+
